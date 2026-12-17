@@ -190,7 +190,7 @@ android {
     dynamicFeatures += setOf(":mosh")
 
     defaultConfig {
-        applicationId = "org.connectbot"
+        applicationId = "br.com.cobeb.connectbot"
 
         minSdk =
             libs.versions.minSdk
